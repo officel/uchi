@@ -39,7 +39,7 @@ repos:
       - id: actionlint
 
   - repo: https://github.com/jdx/jactionlint
-    rev: 1342457921f4894b882889c5beaa42ff39d417e4  # frozen: v2.7.0
+    rev: 78d575f30adb2ba976bff105df28d1c152f2b14e  # frozen: v2.7.1
     hooks:
       - id: jactionlint
 
@@ -49,7 +49,7 @@ repos:
       - id: zizmor
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: bbae6c7d03f733058116f922c835a7fd500ce30a  # frozen: v0.3.10
+    rev: 0bed07a4161aeba394138efd3aa7ff0eb1e21e99  # frozen: v0.4.1
     hooks:
       - id: rumdl
         args: ["--fix"]
@@ -63,7 +63,7 @@ repos:
         types_or: [yaml, markdown]
 
   - repo: https://github.com/golangci/golangci-lint
-    rev: 25c5369a93aacb8cccea0d46e1569ca4a194564d  # frozen: v2.15.0
+    rev: 4142a21e995c290ebc506d2009f7d12be660f01d  # frozen: v2.16.0
     hooks:
       - id: golangci-lint-fmt
       - id: golangci-lint-full
