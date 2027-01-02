@@ -320,7 +320,7 @@ title: Shell Configuration
 
 ```bash {schema=alias}
 alias ll='ls -la'
-````
+```
 
 ここにメモ書きやドキュメントテキストが入ります。この部分は抽出されません。
 
@@ -331,8 +331,7 @@ export EDITOR=vim
 ```bash {schema=alias}
 alias gs='git status'
 ```
-
-````text
+````
 
 #### `uchi gen -i input -o dist` 実行後の生成ファイル構造
 
@@ -377,7 +376,6 @@ dist/
   # shell
   export EDITOR=vim
   ```
-````
 
 ---
 
