@@ -376,7 +376,8 @@ dist/
   ```text
   # shell
   export EDITOR=vim
-  ````
+  ```
+````
 
 ---
 
